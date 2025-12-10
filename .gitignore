@@ -1,0 +1,7 @@
+# .gitignore
+target/
+.idea/
+*.iml
+*.log
+.DS_Store
+serenity.properties
